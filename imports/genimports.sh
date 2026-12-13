@@ -14,6 +14,6 @@ find "$GOROOT/src/" -type d | \
   sort |
 while read i; do
   echo ":unload \"$i\""
-  echo "import _b \"$i\""
+  echo "import \"$i\""
 done
 
